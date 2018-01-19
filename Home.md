@@ -13,12 +13,11 @@ Selezionare una delle 4 facce che si sono create, selezionare "tesselate" per di
 Seleziono i vertici di una delle due diagonali, clicco su Connect poi ripeto il procedimento con i vertici dell'altra diagonale
 ![](https://raw.githubusercontent.com/chiaraboffa/labmod17_ex2/master/img/tutorial/872929%20box4.PNG)
 Ora seleziono il vetrice centrale e clicco su Chamfer per allargare il suo raggio
-![](https://raw.githubusercontent.com/chiaraboffa/labmod17_ex2/master/img/tutorial/872929%20box5.PNG)
-Clicco su edges e seleziono a due a due gli edge appena creati e poi tramite "Connect" (aumento a 4 il numero di segmenti) creo degli altri edges per rendere il centro rotondo. 
+![](https://raw.githubusercontent.com/chiaraboffa/labmod17_ex2/master/img/tutorial/872929%20box5.PNG) 
 ![](https://raw.githubusercontent.com/chiaraboffa/labmod17_ex2/master/img/tutorial/872929%20box6.PNG)
-Selezioni tutti i vertici che ora compongono il centro della faccia e applico il modificatore "Spherify"per renderlo un cerchio perfetto. 
 A questo punto Seleziono la faccia e tramite estrude creo il buco della profondità che mi serve. Ripeto lo stesso passaggio per tutti e 4 le faccio superiori e per la traversa.
 ![](https://raw.githubusercontent.com/chiaraboffa/labmod17_ex2/master/img/tutorial/872929%20box7.PNG) 
+Infine aggiungo il turbosmooth aggiungendo i loop necessari per creare la figura desiderata. 
 ### Creazione degli ultimi dettagli 
 Seleziono la faccia delle gambe che appoggia per terra dopo aver rimosso i loop presenti, clicco il tasto destro e faccio "inset", creo un rettangolo poco più piccolo della faccia 
 ![](https://raw.githubusercontent.com/chiaraboffa/labmod17_ex2/master/img/tutorial/872929%20box8.PNG)

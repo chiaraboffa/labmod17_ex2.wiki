@@ -16,7 +16,6 @@ Ora seleziono il vetrice centrale e clicco su Chamfer per allargare il suo raggi
 ![](https://raw.githubusercontent.com/chiaraboffa/labmod17_ex2/master/img/tutorial/872929%20box5.PNG) 
 ![](https://raw.githubusercontent.com/chiaraboffa/labmod17_ex2/master/img/tutorial/872929%20box6.PNG)
 A questo punto Seleziono la faccia e tramite estrude creo il buco della profondità che mi serve. Ripeto lo stesso passaggio per tutti e 4 le faccio superiori e per la traversa.
-![](https://raw.githubusercontent.com/chiaraboffa/labmod17_ex2/master/img/tutorial/872929%20box7.PNG) 
 Infine aggiungo il turbosmooth aggiungendo i loop necessari per creare la figura desiderata. 
 ### Creazione degli ultimi dettagli 
 Seleziono la faccia delle gambe che appoggia per terra dopo aver rimosso i loop presenti, clicco il tasto destro e faccio "inset", creo un rettangolo poco più piccolo della faccia 
